@@ -1,6 +1,6 @@
 {
     "name": "@ostro/cookie",
-    "version": "2.0.0-alpha.6",
+    "version": "2.0.0",
     "description": "Cookie module for OstroJS",
     "main": "jar.js",
     "scripts": {
@@ -11,8 +11,8 @@
         "lint:check": "tsc --noEmit"
     },
     "dependencies": {
-        "@ostro/contracts": "^2.0.0-alpha.6",
-        "@ostro/support": "^2.0.0-alpha.4",
+        "@ostro/contracts": "^2.0.0",
+        "@ostro/support": "^2.0.0",
         "cookie": "^0.7.2",
         "cookie-signature": "^1.2.2",
         "lodash.get": "^4.4.2",
@@ -47,7 +47,7 @@
         }
     },
     "devDependencies": {
-        "@ostro/builder": "^2.0.0-alpha.5",
+        "@ostro/builder": "^2.0.0",
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",

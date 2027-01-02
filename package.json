@@ -1,6 +1,6 @@
 {
   "name": "@ostro/cookie",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cookie module for OstroJS",
   "main": "jar.js",
   "scripts": {
@@ -15,8 +15,7 @@
     "@ostro/support": "^2.0.0",
     "cookie": "^0.7.2",
     "cookie-signature": "^1.2.2",
-    "lodash.get": "^4.4.2",
-    "lodash.set": "^4.3.2"
+    "lodash.get": "^4.4.2"
   },
   "engines": {
     "node": ">=18.0.0"
